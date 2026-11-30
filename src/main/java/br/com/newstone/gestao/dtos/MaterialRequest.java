@@ -5,7 +5,7 @@ import br.com.newstone.gestao.enums.TipoMaterial;
 import java.math.BigDecimal;
 
 public record MaterialRequest(
-        String name,
-        TipoMaterial tipo,
-        BigDecimal precoM2
+        String nome,
+        BigDecimal precoM2,
+        TipoMaterial tipo
 ) {}

@@ -10,5 +10,5 @@ import java.util.UUID;
 
 public interface PedidoRepository extends JpaRepository<Pedido, UUID> {
 
-    List<Pagamento> findByStatus(StatusPedido status);
+    List<Pagamento> findByStatusPedido(StatusPedido status);
 }

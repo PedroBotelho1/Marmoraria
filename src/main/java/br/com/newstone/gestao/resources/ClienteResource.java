@@ -1,4 +1,4 @@
-package br.com.newstone.gestao.controller;
+package br.com.newstone.gestao.resources;
 
 import br.com.newstone.gestao.dtos.ClienteRequest;
 import br.com.newstone.gestao.dtos.ClienteResponse;
@@ -13,7 +13,7 @@ import java.util.UUID;
 @RestController
 @RequestMapping("/clientes")
 @RequiredArgsConstructor
-public class ClienteController {
+public class ClienteResource {
 
     private final ClienteService clienteService;
 

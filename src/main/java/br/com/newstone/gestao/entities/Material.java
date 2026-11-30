@@ -25,7 +25,7 @@ public class Material {
     @GeneratedValue(strategy = GenerationType.UUID)
     private UUID id;
 
-    private String name;
+    private String nome;
 
     @Column(name = "preco_m2")
     private BigDecimal precoM2;

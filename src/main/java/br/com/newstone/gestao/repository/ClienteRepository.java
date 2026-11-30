@@ -8,7 +8,7 @@ import java.util.UUID;
 
 public interface ClienteRepository extends JpaRepository<Cliente, UUID> {
 
-    boolean existsByNameOrCpf(String nome, String cpf);
+    boolean existsByNomeOrCpf(String nome, String cpf);
 
     List<Cliente> findByNomeContainingIgnoreCase(String nome);
 }
